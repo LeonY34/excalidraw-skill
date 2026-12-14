@@ -1,0 +1,13 @@
+node_modules/
+dist/
+public/fonts/
+browser
+.playwright/
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.log
+.DS_Store
+out/

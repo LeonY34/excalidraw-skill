@@ -1,0 +1,3 @@
+interface:
+  display_name: "Excalidraw"
+  short_description: "Draw editable diagrams with the local Excalidraw compiler"

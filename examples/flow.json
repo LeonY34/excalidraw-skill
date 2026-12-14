@@ -1,0 +1,137 @@
+{
+  "elements": [
+    {
+      "type": "text",
+      "x": 32,
+      "y": 20,
+      "text": "A → B → C",
+      "fontSize": 32
+    },
+    {
+      "type": "rectangle",
+      "id": "a",
+      "x": 32,
+      "y": 110,
+      "width": 160,
+      "height": 90,
+      "backgroundColor": "#e7f5ff",
+      "strokeColor": "#1971c2",
+      "roundness": {
+        "type": 3
+      },
+      "label": {
+        "text": "输入 A"
+      }
+    },
+    {
+      "type": "rectangle",
+      "id": "b",
+      "x": 322,
+      "y": 110,
+      "width": 160,
+      "height": 90,
+      "backgroundColor": "#f3f0ff",
+      "strokeColor": "#6741d9",
+      "roundness": {
+        "type": 3
+      },
+      "label": {
+        "text": "计算 B"
+      }
+    },
+    {
+      "type": "ellipse",
+      "id": "c",
+      "x": 612,
+      "y": 110,
+      "width": 160,
+      "height": 90,
+      "backgroundColor": "#ebfbee",
+      "strokeColor": "#2b8a3e",
+      "label": {
+        "text": "输出 C"
+      }
+    },
+    {
+      "type": "arrow",
+      "id": "ab",
+      "x": 202,
+      "y": 155,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          110,
+          0
+        ]
+      ],
+      "start": {
+        "id": "a"
+      },
+      "end": {
+        "id": "b"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#1971c2"
+    },
+    {
+      "type": "arrow",
+      "id": "bc",
+      "x": 492,
+      "y": 155,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          110,
+          0
+        ]
+      ],
+      "start": {
+        "id": "b"
+      },
+      "end": {
+        "id": "c"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#6741d9"
+    },
+    {
+      "type": "arrow",
+      "id": "feedback",
+      "x": 692,
+      "y": 210,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          75
+        ],
+        [
+          -290,
+          75
+        ],
+        [
+          -290,
+          0
+        ]
+      ],
+      "start": {
+        "id": "c"
+      },
+      "end": {
+        "id": "b"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#d9480f",
+      "strokeStyle": "dashed"
+    }
+  ]
+}
