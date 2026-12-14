@@ -1,5 +1,7 @@
 # Excalidraw Skill for Codex
 
+[![MIT License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 用一句话生成可编辑的手绘流程图、架构图或技术示意图。此项目由社区独立维护，与 Excalidraw 官方无隶属关系。
 
 > $excalidraw 画一个输入、计算、输出三步流程，用橙色虚线表示反馈，另附图注。
@@ -62,7 +64,11 @@ git clone https://github.com/LeonY34/excalidraw-skill.git "$HOME/.codex/skills/e
 
 感谢 [Excalidraw](https://github.com/excalidraw/excalidraw) 团队和所有贡献者开源这款手绘白板及其绘图 API。借助你们的工作，生成的图可以在 Excalidraw 中继续编辑，移动节点时，绑定的箭头也会跟着移动。
 
-## 第三方许可
+## 许可证
+
+本项目的原创代码、Skill 和文档采用 [MIT 许可证](LICENSE)。Copyright © 2026 LeonY34。
+
+### 第三方许可
 
 本项目通过 npm 调用 [Excalidraw 0.18.1](https://github.com/excalidraw/excalidraw/tree/v0.18.1)，其 MIT 许可与版权声明见 [LICENSE.excalidraw](LICENSE.excalidraw)。该文件仅适用于上游 Excalidraw。
 
