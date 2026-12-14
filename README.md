@@ -10,7 +10,32 @@
 
 ## 安装
 
-建议在 macOS 或 Linux 上使用 Node.js 22.12+ 和 npm。如果已有同名技能，请先备份并移走旧版。
+以下三种方式任选一种。推荐使用 macOS 或 Linux，提前安装 Git、Node.js 22.12+ 和 npm。首次安装需要联网下载依赖和 Chromium，之后可以离线绘图。无需注册 npm 账号。
+
+如果已经安装过同名 Skill，请先检查 `~/.agents/skills/excalidraw` 和 `~/.codex/skills/excalidraw`，备份已有修改，避免重复安装或覆盖。
+
+### 方式一 · 让 Codex 安装
+
+把下面这段话发给 Codex 即可。
+
+> 请从 https://github.com/LeonY34/excalidraw-skill 安装 excalidraw 到我的个人 Codex 技能目录。如果已有同名技能，先停下来告诉我。安装后在包含 SKILL.md 的目录依次执行 `npm ci`、`npm run setup:browser`、`npm run build` 和 `npm test`，并告诉我测试结果。
+
+### 方式二 · 使用 Skills CLI
+
+[Skills CLI](https://github.com/vercel-labs/skills) 会把技能文件安装到个人技能目录。请复制整段命令，后续步骤会安装渲染器依赖、下载浏览器、构建并运行测试。
+
+```sh
+npx --yes skills add LeonY34/excalidraw-skill -g -a codex -y &&
+  cd "$HOME/.agents/skills/excalidraw" &&
+  npm ci &&
+  npm run setup:browser &&
+  npm run build &&
+  npm test
+```
+
+### 方式三 · 使用 Git 克隆
+
+如果希望保留 Git 历史、修改源码或用 `git pull` 更新，可以直接克隆仓库。
 
 ```sh
 git clone https://github.com/LeonY34/excalidraw-skill.git "$HOME/.codex/skills/excalidraw" &&
@@ -21,7 +46,9 @@ git clone https://github.com/LeonY34/excalidraw-skill.git "$HOME/.codex/skills/e
   npm test
 ```
 
-首次安装需要联网。安装后新开 Codex 会话，通过 `$excalidraw` 调用。也可在项目根目录直接运行示例。
+## 验证安装
+
+测试通过后，新开一个 Codex 会话，试试页面顶部的 `$excalidraw` 示例。也可以在包含 `SKILL.md` 的目录运行以下命令，查看 `out/` 下生成的三个文件。
 
 ```sh
 ./bin/excalidraw examples/flow.json --out out/flow
