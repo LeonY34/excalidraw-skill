@@ -1,0 +1,271 @@
+{
+  "elements": [
+    {
+      "id": "Q",
+      "type": "rectangle",
+      "x": 20,
+      "y": 20,
+      "width": 80,
+      "height": 70,
+      "roundness": {
+        "type": 3
+      },
+      "strokeColor": "#1864ab",
+      "backgroundColor": "#e7f5ff",
+      "label": {
+        "text": "Q",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "K",
+      "type": "rectangle",
+      "x": 20,
+      "y": 140,
+      "width": 80,
+      "height": 70,
+      "roundness": {
+        "type": 3
+      },
+      "strokeColor": "#1864ab",
+      "backgroundColor": "#e7f5ff",
+      "label": {
+        "text": "K",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "V",
+      "type": "rectangle",
+      "x": 20,
+      "y": 260,
+      "width": 80,
+      "height": 70,
+      "roundness": {
+        "type": 3
+      },
+      "strokeColor": "#1864ab",
+      "backgroundColor": "#e7f5ff",
+      "label": {
+        "text": "V",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "score",
+      "type": "rectangle",
+      "x": 200,
+      "y": 80,
+      "width": 160,
+      "height": 70,
+      "roundness": {
+        "type": 3
+      },
+      "strokeColor": "#6741d9",
+      "backgroundColor": "#f3f0ff",
+      "label": {
+        "text": "QK\u1d40 / \u221ad",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "weights",
+      "type": "rectangle",
+      "x": 440,
+      "y": 80,
+      "width": 150,
+      "height": 70,
+      "roundness": {
+        "type": 3
+      },
+      "strokeColor": "#6741d9",
+      "backgroundColor": "#f3f0ff",
+      "label": {
+        "text": "Softmax",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "mix",
+      "type": "rectangle",
+      "x": 670,
+      "y": 80,
+      "width": 120,
+      "height": 70,
+      "roundness": {
+        "type": 3
+      },
+      "strokeColor": "#087f5b",
+      "backgroundColor": "#d3f9d8",
+      "label": {
+        "text": "A \u00d7 V",
+        "fontSize": 22
+      }
+    },
+    {
+      "id": "output",
+      "type": "rectangle",
+      "x": 870,
+      "y": 80,
+      "width": 130,
+      "height": 70,
+      "roundness": {
+        "type": 3
+      },
+      "strokeColor": "#087f5b",
+      "backgroundColor": "#d3f9d8",
+      "label": {
+        "text": "Output",
+        "fontSize": 22
+      }
+    },
+    {
+      "type": "arrow",
+      "id": "Q-score",
+      "x": 110,
+      "y": 55,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          80,
+          44
+        ]
+      ],
+      "start": {
+        "id": "Q"
+      },
+      "end": {
+        "id": "score"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#1864ab"
+    },
+    {
+      "type": "arrow",
+      "id": "K-score",
+      "x": 110,
+      "y": 175,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          80,
+          -44
+        ]
+      ],
+      "start": {
+        "id": "K"
+      },
+      "end": {
+        "id": "score"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#1864ab"
+    },
+    {
+      "type": "arrow",
+      "id": "score-weights",
+      "x": 370,
+      "y": 115,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          60,
+          0
+        ]
+      ],
+      "start": {
+        "id": "score"
+      },
+      "end": {
+        "id": "weights"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#6741d9"
+    },
+    {
+      "type": "arrow",
+      "id": "weights-mix",
+      "x": 600,
+      "y": 115,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          60,
+          0
+        ]
+      ],
+      "start": {
+        "id": "weights"
+      },
+      "end": {
+        "id": "mix"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#6741d9"
+    },
+    {
+      "type": "arrow",
+      "id": "V-mix",
+      "x": 110,
+      "y": 295,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          620,
+          0
+        ],
+        [
+          620,
+          -135
+        ]
+      ],
+      "start": {
+        "id": "V"
+      },
+      "end": {
+        "id": "mix"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#1864ab"
+    },
+    {
+      "type": "arrow",
+      "id": "mix-output",
+      "x": 800,
+      "y": 115,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          60,
+          0
+        ]
+      ],
+      "start": {
+        "id": "mix"
+      },
+      "end": {
+        "id": "output"
+      },
+      "endArrowhead": "arrow",
+      "strokeColor": "#087f5b"
+    }
+  ]
+}
